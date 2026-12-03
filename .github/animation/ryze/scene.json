@@ -1,0 +1,50 @@
+{
+  "id": "N08",
+  "title": "MMM input contract",
+  "prompt": "Is every geo-week-channel cell present?",
+  "left_title": "Manual coverage check",
+  "right_title": "Local contract CLI",
+  "left_steps": [
+    "Open the calendar, map and observations",
+    "List every expected geo-week-channel key",
+    "Compare expected keys with observations"
+  ],
+  "right_steps": [
+    "Select the three input CSVs and both geos",
+    "Run contract.py to check grid coverage"
+  ],
+  "left_note": "Use the expected keys from the same inputs.",
+  "right_note": "Automatically validates the saved local inputs.",
+  "right_kind": "verified_local",
+  "result_title": "Coverage before modeling",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Geos × weeks × channels",
+      "2 × 4 × 2"
+    ],
+    [
+      "Expected cells found",
+      "16 / 16"
+    ],
+    [
+      "Missing cells",
+      "0"
+    ]
+  ],
+  "evidence": "README.md#quick-start; contract.py; examples/observations.csv",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "calendar.csv",
+    "observations.csv"
+  ],
+  "left_origin": "Files shown: 2 of 3",
+  "left_target": "Coverage spreadsheet",
+  "left_button": "Compare key grid",
+  "right_actor": "MMM contract CLI",
+  "right_state": "Calendar, map and data selected",
+  "right_button": "Check coverage",
+  "right_progress": "Counting geo-week-channel keys",
+  "right_done": "16 of 16 cells present"
+}

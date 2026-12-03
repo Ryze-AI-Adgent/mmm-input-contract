@@ -1,0 +1,4 @@
+Ryze MMM Input Contract
+Copyright (c) 2026 guyfinland60-cpu
+
+Original Python checker and invented examples. The contract is inspired by the documented dimensions of Meridian input data, at https://developers.google.com/meridian/docs/advanced-modeling/input-data. The repository does not include Meridian source code.

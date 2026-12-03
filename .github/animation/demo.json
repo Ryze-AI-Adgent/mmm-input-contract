@@ -1,0 +1,19 @@
+{
+  "title": "Check MMM input coverage",
+  "mode": "Local CSV / synthetic geography, week and channel grid",
+  "command": "python contract.py examples/calendar.csv examples/channel_map.csv examples/observations.csv --geos north south",
+  "result": [
+    [
+      "green",
+      "Coverage 16/16 expected geo-week-channel cells (2 geos, 4 weeks, 2 channels)"
+    ],
+    [
+      "text",
+      "2 geographies / 4 weeks / 2 channels"
+    ]
+  ],
+  "exit_code": 0,
+  "footer": "Selected fields from the actual output of the synthetic fixture.",
+  "alt": "The input validator reports all sixteen expected cells present.",
+  "capture_source_commit": "98c4fb92443f1c834c5102c5f6a028f9c494c151"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "N08",
+  "title": "MMM input contract",
+  "prompt": "Is every geo-week-channel cell present?",
+  "left_title": "Manual coverage check",
+  "right_title": "Ryze AI + local workflow",
+  "left_steps": [
+    "Retrieve calendar.csv",
+    "Retrieve observations.csv",
+    "Retrieve channel_map.csv"
+  ],
+  "right_steps": [
+    "Select the three input CSVs and both geos",
+    "Run contract.py to check grid coverage"
+  ],
+  "left_note": "Use the expected keys from the same inputs.",
+  "right_note": "Automatically validates the saved local inputs.",
+  "right_kind": "related",
+  "result_title": "Coverage before modeling",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Geos × weeks × channels",
+      "2 × 4 × 2"
+    ],
+    [
+      "Expected cells found",
+      "16 / 16"
+    ],
+    [
+      "Missing cells",
+      "0"
+    ]
+  ],
+  "evidence": "README.md#quick-start; contract.py; examples/observations.csv",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "calendar.csv",
+    "observations.csv",
+    "channel_map.csv"
+  ],
+  "left_origin": "Files shown: 2 of 3",
+  "left_target": "Coverage spreadsheet",
+  "left_button": "Compare key grid",
+  "right_actor": "Ryze AI",
+  "right_state": "Connected in sample",
+  "right_button": "Check coverage",
+  "right_progress": "Use account context alongside the local coverage check",
+  "right_done": "Use account context alongside the local coverage check",
+  "left_transfer_mode": "local",
+  "right_platform": "Google Ads",
+  "right_workflow": "related",
+  "right_prompt": "Review weekly spend across available campaigns",
+  "right_connect_button": "Connect source",
+  "right_result_title": "Local result: Coverage before modeling",
+  "right_result_context": "Local tool output"
+}

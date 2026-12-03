@@ -1,0 +1,17 @@
+geo,week,channel,spend,exposure,kpi
+north,2026-03-02,search,100,1000,42
+north,2026-03-02,video,105,1050,42
+north,2026-03-09,search,110,1010,43
+north,2026-03-09,video,115,1060,43
+north,2026-03-16,search,120,1020,44
+north,2026-03-16,video,125,1070,44
+north,2026-03-23,search,130,1030,45
+north,2026-03-23,video,135,1080,45
+south,2026-03-02,search,130,1100,52
+south,2026-03-02,video,135,1150,52
+south,2026-03-09,search,140,1110,53
+south,2026-03-09,video,145,1160,53
+south,2026-03-16,search,150,1120,54
+south,2026-03-16,video,155,1170,54
+south,2026-03-23,search,160,1130,55
+south,2026-03-23,video,165,1180,55
